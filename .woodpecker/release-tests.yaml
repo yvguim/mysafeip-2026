@@ -14,6 +14,8 @@ when:
     ref: refs/heads/feat/admin-password-reset
   - event: push
     ref: refs/heads/feat/packaged-password-recovery
+  - event: push
+    ref: refs/heads/chore/update-runtime-dependencies
 
 steps:
   - name: quality-public-source
